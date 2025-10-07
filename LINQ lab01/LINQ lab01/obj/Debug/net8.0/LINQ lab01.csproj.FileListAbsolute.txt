@@ -1,0 +1,14 @@
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\bin\Debug\net8.0\LINQ lab01.exe
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\bin\Debug\net8.0\LINQ lab01.deps.json
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\bin\Debug\net8.0\LINQ lab01.runtimeconfig.json
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\bin\Debug\net8.0\LINQ lab01.dll
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\bin\Debug\net8.0\LINQ lab01.pdb
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.AssemblyInfoInputs.cache
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.AssemblyInfo.cs
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.csproj.CoreCompileInputs.cache
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.dll
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\refint\LINQ lab01.dll
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.pdb
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\LINQ lab01.genruntimeconfig.cache
+C:\Users\epicn\Desktop\LINQ day01 lab01\LINQ lab01\LINQ lab01\obj\Debug\net8.0\ref\LINQ lab01.dll
